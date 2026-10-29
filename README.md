@@ -1,4 +1,4 @@
-# CycleCalcs (cyclecalcs)
+# CycleCalcs
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,855 +66,233 @@
 
 CycleCalcs publishes a read-only positional-astronomy engine as both a REST API and a hosted MCP server over the same core: sun and moon rise/set and twilight, moon phases and libration, planet positions and a visibility board, eclipses with per-observer local circumstances, seasons, apsides, lunar nodes, retrograde stations, conjunctions and angular separation, sidereal time, the equation of time, Jupiter's Galilean moons, sky quality and dark-sky windows, place lookup, and a one-call whole-sky snapshot. It returns the named answer and the numbers behind it rather than raw ephemeris, and every response states its frame, epoch, time scale and refraction model. Computed live with the MIT-licensed Astronomy Engine, arcminute class for the Sun, Moon and planets from 1700 to 2200. Twenty-nine GET endpoints, JSON/CSV/TXT, RFC 9457 problem documents, open CORS, and a free tier that needs no key, no signup and no card; paid volume tiers sell through RapidAPI. Pure astronomy — no astrology and no claims that sky events affect people or Earth.
 
-**APIs.json:** [https://cyclecalcs.apievangelist.com/apis.yml](https://cyclecalcs.apievangelist.com/apis.yml)
+**Areas:** Astronomy · Space · Science · Ephemeris · Sun · Moon · Planets · Eclipses · Time · Calendar · Geolocation · MCP
 
-## Tags
+## CycleCalcs on APIs.io
 
-- Astronomy
-- Space
-- Science
-- Ephemeris
-- Sun
-- Moon
-- Planets
-- Eclipses
-- Time
-- Calendar
-- Geolocation
-- MCP
-- Agent-native
+Everything profiled for CycleCalcs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cyclecalcs/](https://apis.io/providers/cyclecalcs/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (30)
 
-- **Created:** 2026-08-09
-- **Modified:** 2026-08-09
+- [CycleCalcs MCP Server](https://apis.io/apis/cyclecalcs/cyclecalcs-mcp-server/) — Hosted stateless Streamable HTTP MCP server exposing 11 astronomy tools backed by the v2 REST endpoints. Tool calls work without a key up to 50 a day per…
+- [CycleCalcs Apsides API](https://apis.io/apis/cyclecalcs/cyclecalcs-apsides-api/) — The Apsides API from CycleCalcs — 1 operation(s) for apsides.
+- [CycleCalcs Attribution API](https://apis.io/apis/cyclecalcs/cyclecalcs-attribution-api/) — The Attribution API from CycleCalcs — 1 operation(s) for attribution.
+- [CycleCalcs Conjunctions API](https://apis.io/apis/cyclecalcs/cyclecalcs-conjunctions-api/) — The Conjunctions API from CycleCalcs — 1 operation(s) for conjunctions.
+- [CycleCalcs Conventions API](https://apis.io/apis/cyclecalcs/cyclecalcs-conventions-api/) — The Conventions API from CycleCalcs — 1 operation(s) for conventions.
+- [CycleCalcs Astronomy API](https://apis.io/apis/cyclecalcs/cyclecalcs-cyclecalcs-astronomy-api-api/) — The CycleCalcs Astronomy API API from CycleCalcs — 1 operation(s) for cyclecalcs astronomy api.
+- [CycleCalcs Cycles API](https://apis.io/apis/cyclecalcs/cyclecalcs-cycles-api/) — The Cycles API from CycleCalcs — 1 operation(s) for cycles.
+- [CycleCalcs Dark Window API](https://apis.io/apis/cyclecalcs/cyclecalcs-dark-window-api/) — The Dark Window API from CycleCalcs — 1 operation(s) for dark window.
+- [CycleCalcs Eclipses API](https://apis.io/apis/cyclecalcs/cyclecalcs-eclipses-api/) — The Eclipses API from CycleCalcs — 1 operation(s) for eclipses.
+- [CycleCalcs Enums API](https://apis.io/apis/cyclecalcs/cyclecalcs-enums-api/) — The Enums API from CycleCalcs — 1 operation(s) for enums.
+- [CycleCalcs Equation Of Time API](https://apis.io/apis/cyclecalcs/cyclecalcs-equation-of-time-api/) — The Equation Of Time API from CycleCalcs — 1 operation(s) for equation of time.
+- [CycleCalcs Jupiter Moons API](https://apis.io/apis/cyclecalcs/cyclecalcs-jupiter-moons-api/) — The Jupiter Moons API from CycleCalcs — 1 operation(s) for jupiter moons.
+- [CycleCalcs Libration API](https://apis.io/apis/cyclecalcs/cyclecalcs-libration-api/) — The Libration API from CycleCalcs — 1 operation(s) for libration.
+- [CycleCalcs Moon API](https://apis.io/apis/cyclecalcs/cyclecalcs-moon-api/) — The Moon API from CycleCalcs — 1 operation(s) for moon.
+- [CycleCalcs Moon Nodes API](https://apis.io/apis/cyclecalcs/cyclecalcs-moon-nodes-api/) — The Moon Nodes API from CycleCalcs — 1 operation(s) for moon nodes.
+- [CycleCalcs Phases API](https://apis.io/apis/cyclecalcs/cyclecalcs-phases-api/) — The Phases API from CycleCalcs — 1 operation(s) for phases.
+- [CycleCalcs Places API](https://apis.io/apis/cyclecalcs/cyclecalcs-places-api/) — The Places API from CycleCalcs — 1 operation(s) for places.
+- [CycleCalcs Planet Board API](https://apis.io/apis/cyclecalcs/cyclecalcs-planet-board-api/) — The Planet Board API from CycleCalcs — 1 operation(s) for planet board.
+- [CycleCalcs Planet Events API](https://apis.io/apis/cyclecalcs/cyclecalcs-planet-events-api/) — The Planet Events API from CycleCalcs — 1 operation(s) for planet events.
+- [CycleCalcs Positions API](https://apis.io/apis/cyclecalcs/cyclecalcs-positions-api/) — The Positions API from CycleCalcs — 1 operation(s) for positions.
+- [CycleCalcs Retrogrades API](https://apis.io/apis/cyclecalcs/cyclecalcs-retrogrades-api/) — The Retrogrades API from CycleCalcs — 1 operation(s) for retrogrades.
+- [CycleCalcs Rise Set API](https://apis.io/apis/cyclecalcs/cyclecalcs-rise-set-api/) — The Rise Set API from CycleCalcs — 1 operation(s) for rise set.
+- [CycleCalcs Seasons API](https://apis.io/apis/cyclecalcs/cyclecalcs-seasons-api/) — The Seasons API from CycleCalcs — 1 operation(s) for seasons.
+- [CycleCalcs Separation API](https://apis.io/apis/cyclecalcs/cyclecalcs-separation-api/) — The Separation API from CycleCalcs — 1 operation(s) for separation.
+- [CycleCalcs Sidereal Time API](https://apis.io/apis/cyclecalcs/cyclecalcs-sidereal-time-api/) — The Sidereal Time API from CycleCalcs — 1 operation(s) for sidereal time.
+- [CycleCalcs Sky Quality API](https://apis.io/apis/cyclecalcs/cyclecalcs-sky-quality-api/) — The Sky Quality API from CycleCalcs — 1 operation(s) for sky quality.
+- [CycleCalcs Sun API](https://apis.io/apis/cyclecalcs/cyclecalcs-sun-api/) — The Sun API from CycleCalcs — 1 operation(s) for sun.
+- [CycleCalcs Time API](https://apis.io/apis/cyclecalcs/cyclecalcs-time-api/) — The Time API from CycleCalcs — 1 operation(s) for time.
+- [CycleCalcs Today API](https://apis.io/apis/cyclecalcs/cyclecalcs-today-api/) — The Today API from CycleCalcs — 1 operation(s) for today.
+- [CycleCalcs Twilight API](https://apis.io/apis/cyclecalcs/cyclecalcs-twilight-api/) — The Twilight API from CycleCalcs — 1 operation(s) for twilight.
 
-## APIs
+### Published properties
 
-### CycleCalcs MCP Server
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Hosted stateless Streamable HTTP MCP server exposing 11 astronomy tools backed by the v2 REST endpoints. Requires Bearer RapidAPI key on every call; basic plan free. Works with Claude Code, custom connectors, and OpenAI Responses API mcp tool.
+#### Arazzo workflows (3)
 
-- **Human URL:** [https://www.cyclecalcs.com/api/mcp.html](https://www.cyclecalcs.com/api/mcp.html)
-- **Base URL:** `https://www.cyclecalcs.com/mcp`
+Multi-step workflows that chain operations into a business task.
 
-#### Tags
+- [Is the next eclipse visible from here](https://apis.io/arazzos/cyclecalcs/cyclecalcs-eclipse-visibility/)
+- [Build a sun and moon calendar for a location](https://apis.io/arazzos/cyclecalcs/cyclecalcs-sun-moon-calendar/)
+- [Tonight's sky for a place](https://apis.io/arazzos/cyclecalcs/cyclecalcs-tonights-sky/)
 
-- Astronomy
-- Space
-- Science
-- Ephemeris
-- Sun
-- Moon
-- Planets
-- Eclipses
-- Time
-- Calendar
-- Geolocation
-- MCP
-- Agent-native
+#### MCP servers (1)
 
-#### Properties
+Model Context Protocol servers that expose the API to agents.
 
-- [M C P Server](https://www.cyclecalcs.com/mcp)
-- [M C P Server](mcp/cyclecalcs-mcp.yml)
-- [Tool Crosswalk](mcp/cyclecalcs-tool-crosswalk.yml)
-- [Documentation](https://www.cyclecalcs.com/api/mcp.html)
-- [Postman Collection](collections/cyclecalcs-apsides-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-apsides-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-attribution-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-attribution-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-conjunctions-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-conjunctions-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-conventions-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-conventions-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-cyclecalcs-astronomy-api-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-cyclecalcs-astronomy-api-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-cycles-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-cycles-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-dark-window-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-dark-window-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-eclipses-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-eclipses-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-enums-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-enums-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-equation-of-time-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-equation-of-time-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-jupiter-moons-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-jupiter-moons-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-libration-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-libration-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-moon-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-moon-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-moon-nodes-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-moon-nodes-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-phases-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-phases-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-places-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-places-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-planet-board-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-planet-board-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-planet-events-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-planet-events-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-positions-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-positions-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-retrogrades-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-retrogrades-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-rise-set-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-rise-set-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-seasons-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-seasons-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-separation-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-separation-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-sidereal-time-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-sidereal-time-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-sky-quality-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-sky-quality-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-sun-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-sun-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-time-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-time-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-today-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-today-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/cyclecalcs-twilight-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-twilight-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [CycleCalcs Astronomy](https://apis.io/servers/cyclecalcs/mcp/)
 
-### CycleCalcs Apsides API
+#### Agentic access (1)
 
-The Apsides API from CycleCalcs — 1 operation(s) for apsides.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
+- [Cyclecalcs Agentic Access](https://apis.io/agentic-access/cyclecalcs/cyclecalcs-agentic-access/)
 
-#### Tags
+#### JSON Schema (1)
 
-- Apsides
+The data models the API reads and writes.
 
-#### Properties
+- [Envelope](https://apis.io/schemas/cyclecalcs/cyclecalcs-envelope/)
 
-- [OpenAPI](openapi/cyclecalcs-apsides-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-apsides-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-apsides-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cyclecalcs Context](https://apis.io/jsonld/cyclecalcs/cyclecalcs-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Cyclecalcs Vocabulary](https://apis.io/vocabularies/cyclecalcs/cyclecalcs-vocabulary/)
+
+#### Examples (12)
+
+Example requests and responses.
+
+- [Cyclecalcs V2 Cycles Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-cycles-example/)
+- [Cyclecalcs V2 Dark Window Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-dark-window-example/)
+- [Cyclecalcs V2 Eclipses Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-eclipses-example/)
+- [Cyclecalcs V2 Moon Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-moon-example/)
+- [Cyclecalcs V2 Phases Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-phases-example/)
+- [Cyclecalcs V2 Places Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-places-example/)
+- [Cyclecalcs V2 Planet Board Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-planet-board-example/)
+- [Cyclecalcs V2 Planet Events Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-planet-events-example/)
+- [Cyclecalcs V2 Positions Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-positions-example/)
+- [Cyclecalcs V2 Rise Set Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-rise-set-example/)
+- [Cyclecalcs V2 Sun Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-sun-example/)
+- [Cyclecalcs V2 Today Example](https://apis.io/examples/cyclecalcs/cyclecalcs-v2-today-example/)
+
+#### Collections (30)
+
+Postman and Open Collection request collections.
+
+- [CycleCalcs Astronomy Apsides API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-apsides-api/)
+- [CycleCalcs Astronomy Attribution API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-attribution-api/)
+- [CycleCalcs Astronomy Conjunctions API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-conjunctions-api/)
+- [CycleCalcs Astronomy Conventions API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-conventions-api/)
+- [CycleCalcs Astronomy CycleCalcs Astronomy API API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-cyclecalcs-astronomy-api-api/)
+- [CycleCalcs Astronomy Cycles API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-cycles-api/)
+- [CycleCalcs Astronomy Dark Window API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-dark-window-api/)
+- [CycleCalcs Astronomy Eclipses API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-eclipses-api/)
+- [CycleCalcs Astronomy Enums API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-enums-api/)
+- [CycleCalcs Astronomy Equation Of Time API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-equation-of-time-api/)
+- [CycleCalcs Astronomy Jupiter Moons API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-jupiter-moons-api/)
+- [CycleCalcs Astronomy Libration API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-libration-api/)
+- [CycleCalcs Astronomy Moon API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-moon-api/)
+- [CycleCalcs Astronomy Moon Nodes API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-moon-nodes-api/)
+- [CycleCalcs Astronomy Phases API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-phases-api/)
+- [CycleCalcs Astronomy Places API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-places-api/)
+- [CycleCalcs Astronomy Planet Board API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-planet-board-api/)
+- [CycleCalcs Astronomy Planet Events API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-planet-events-api/)
+- [CycleCalcs Astronomy Positions API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-positions-api/)
+- [CycleCalcs Astronomy Retrogrades API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-retrogrades-api/)
+- [CycleCalcs Astronomy Rise Set API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-rise-set-api/)
+- [CycleCalcs Astronomy Seasons API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-seasons-api/)
+- [CycleCalcs Astronomy Separation API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-separation-api/)
+- [CycleCalcs Astronomy Sidereal Time API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-sidereal-time-api/)
+- [CycleCalcs Astronomy Sky Quality API](https://apis.io/collections/cyclecalcs/open-cyclecalcs-sky-quality-api/)
+- …and 5 more published on APIs.io
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Cyclecalcs Astronomy Overlay](https://apis.io/overlays/cyclecalcs/cyclecalcs-astronomy-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CycleCalcs API Rules](https://apis.io/rules/cyclecalcs/cyclecalcs-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Cyclecalcs Authentication](https://apis.io/security/cyclecalcs/cyclecalcs-authentication/)
+- [Cyclecalcs Domain Security](https://apis.io/security/cyclecalcs/cyclecalcs-domain-security/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Cyclecalcs Plans](https://apis.io/plans/cyclecalcs/cyclecalcs-plans/)
+- [Cyclecalcs Plans Pricing](https://apis.io/plans/cyclecalcs/cyclecalcs-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Cyclecalcs Rate Limits](https://apis.io/rate-limits/cyclecalcs/cyclecalcs-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.cyclecalcs.com/)
 - [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Attribution API
-
-The Attribution API from CycleCalcs — 1 operation(s) for attribution.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Attribution
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-attribution-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-attribution-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-attribution-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Conjunctions API
-
-The Conjunctions API from CycleCalcs — 1 operation(s) for conjunctions.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Conjunctions
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-conjunctions-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-conjunctions-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-conjunctions-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Conventions API
-
-The Conventions API from CycleCalcs — 1 operation(s) for conventions.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Conventions
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-conventions-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-conventions-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-conventions-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs CycleCalcs Astronomy API API
-
-The CycleCalcs Astronomy API API from CycleCalcs — 1 operation(s) for cyclecalcs astronomy api.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- CycleCalcs Astronomy API
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-cyclecalcs-astronomy-api-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-cyclecalcs-astronomy-api-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-cyclecalcs-astronomy-api-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Cycles API
-
-The Cycles API from CycleCalcs — 1 operation(s) for cycles.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Cycles
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-cycles-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-cycles-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-cycles-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Dark Window API
-
-The Dark Window API from CycleCalcs — 1 operation(s) for dark window.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Dark Window
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-dark-window-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-dark-window-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-dark-window-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Eclipses API
-
-The Eclipses API from CycleCalcs — 1 operation(s) for eclipses.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Eclipses
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-eclipses-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-eclipses-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-eclipses-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Enums API
-
-The Enums API from CycleCalcs — 1 operation(s) for enums.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Enums
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-enums-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-enums-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-enums-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Equation Of Time API
-
-The Equation Of Time API from CycleCalcs — 1 operation(s) for equation of time.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Equation Of Time
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-equation-of-time-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-equation-of-time-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-equation-of-time-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Jupiter Moons API
-
-The Jupiter Moons API from CycleCalcs — 1 operation(s) for jupiter moons.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Jupiter Moons
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-jupiter-moons-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-jupiter-moons-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-jupiter-moons-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Libration API
-
-The Libration API from CycleCalcs — 1 operation(s) for libration.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Libration
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-libration-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-libration-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-libration-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Moon API
-
-The Moon API from CycleCalcs — 1 operation(s) for moon.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Moon
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-moon-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-moon-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-moon-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Moon Nodes API
-
-The Moon Nodes API from CycleCalcs — 1 operation(s) for moon nodes.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Moon Nodes
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-moon-nodes-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-moon-nodes-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-moon-nodes-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Phases API
-
-The Phases API from CycleCalcs — 1 operation(s) for phases.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Phases
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-phases-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-phases-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-phases-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Places API
-
-The Places API from CycleCalcs — 1 operation(s) for places.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Places
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-places-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-places-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-places-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Planet Board API
-
-The Planet Board API from CycleCalcs — 1 operation(s) for planet board.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Planet Board
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-planet-board-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-planet-board-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-planet-board-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Planet Events API
-
-The Planet Events API from CycleCalcs — 1 operation(s) for planet events.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Planet Events
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-planet-events-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-planet-events-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-planet-events-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Positions API
-
-The Positions API from CycleCalcs — 1 operation(s) for positions.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Positions
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-positions-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-positions-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-positions-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Retrogrades API
-
-The Retrogrades API from CycleCalcs — 1 operation(s) for retrogrades.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Retrogrades
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-retrogrades-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-retrogrades-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-retrogrades-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Rise Set API
-
-The Rise Set API from CycleCalcs — 1 operation(s) for rise set.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Rise Set
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-rise-set-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-rise-set-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-rise-set-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Seasons API
-
-The Seasons API from CycleCalcs — 1 operation(s) for seasons.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Seasons
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-seasons-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-seasons-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-seasons-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Separation API
-
-The Separation API from CycleCalcs — 1 operation(s) for separation.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Separation
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-separation-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-separation-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-separation-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Sidereal Time API
-
-The Sidereal Time API from CycleCalcs — 1 operation(s) for sidereal time.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Sidereal Time
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-sidereal-time-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-sidereal-time-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-sidereal-time-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Sky Quality API
-
-The Sky Quality API from CycleCalcs — 1 operation(s) for sky quality.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Sky Quality
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-sky-quality-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-sky-quality-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-sky-quality-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Sun API
-
-The Sun API from CycleCalcs — 1 operation(s) for sun.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Sun
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-sun-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-sun-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-sun-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Time API
-
-The Time API from CycleCalcs — 1 operation(s) for time.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Time
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-time-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-time-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-time-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Today API
-
-The Today API from CycleCalcs — 1 operation(s) for today.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Today
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-today-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-today-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-today-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-### CycleCalcs Twilight API
-
-The Twilight API from CycleCalcs — 1 operation(s) for twilight.
-
-- **Human URL:** [https://www.cyclecalcs.com/api.html](https://www.cyclecalcs.com/api.html)
-- **Base URL:** `https://www.cyclecalcs.com/v2`
-
-#### Tags
-
-- Twilight
-
-#### Properties
-
-- [OpenAPI](openapi/cyclecalcs-twilight-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cyclecalcs-twilight-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cyclecalcs-twilight-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [Documentation](https://www.cyclecalcs.com/api/keys.html)
-- [Documentation](https://www.cyclecalcs.com/api/errors.html)
-- [Documentation](https://www.cyclecalcs.com/api/status.html)
-- [Documentation](https://www.cyclecalcs.com/api/accuracy.html)
-- [L L Ms Txt](https://www.cyclecalcs.com/llms.txt)
-- [L L Ms Txt](https://www.cyclecalcs.com/v2/llms-full.txt)
-
-## Common Properties
-
-- [Overlay](overlays/cyclecalcs-astronomy-overlay.yaml)
-- [Agentic Access](agentic-access/cyclecalcs-agentic-access.yml)
-- [Domain Security](security/cyclecalcs-domain-security.yml)
-- [Authentication](authentication/cyclecalcs-authentication.yml)
-- [Developer Portal](https://www.cyclecalcs.com/api.html)
-- [Documentation](https://www.cyclecalcs.com/api/reference.html)
-- [API Reference](https://www.cyclecalcs.com/api/reference.html)
-- [Getting Started](https://www.cyclecalcs.com/api.html)
-- [Support](https://www.cyclecalcs.com/about.html)
+- [Getting started](https://www.cyclecalcs.com/api.html)
+- [API reference](https://www.cyclecalcs.com/api/reference.html)
 - [Pricing](https://rapidapi.com/info-8KZIhinZ9/api/cyclecalcs-astronomy-api3)
-- [Sign Up](https://rapidapi.com/info-8KZIhinZ9/api/cyclecalcs-astronomy-api3)
-- [Terms of Service](https://www.cyclecalcs.com/api/terms.html)
-- [Privacy Policy](https://www.cyclecalcs.com/privacy.html)
-- [Status Page](https://stats.uptimerobot.com/b2ue50rVZI)
-- [Deprecation](https://www.cyclecalcs.com/api/versioning.html)
-- [Lifecycle](lifecycle/cyclecalcs-lifecycle.yml)
-- [Conventions](conventions/cyclecalcs-conventions.yml)
-- [Idempotency](conventions/cyclecalcs-conventions.yml)
-- [Error Catalog](errors/cyclecalcs-problem-types.yml)
-- [Conformance](conformance/cyclecalcs-conformance.yml)
-- [Well Known](well-known/cyclecalcs-well-known.yml)
-- [A P I Catalog](https://www.cyclecalcs.com/.well-known/api-catalog)
-- [Packages](packages/cyclecalcs-packages.yml)
-- [Vocabulary](vocabulary/cyclecalcs-vocabulary.yml)
-- [Data Model](data-model/cyclecalcs-data-model.yml)
-- [Sandbox](sandbox/cyclecalcs-sandbox.yml)
-- [Components](components/cyclecalcs-components.yml)
-- [Rate Limits](rate-limits/cyclecalcs-rate-limits.yml)
-- [Plans](plans/cyclecalcs-plans.yml)
-- [Examples](examples/_index.yml)
-- [L L Ms Txt](llms/cyclecalcs-llms.txt)
-- [Agent Skill](skills/_index.yml)
-- [Arazzo](arazzo/cyclecalcs-tonights-sky.yml) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
-- [Arazzo](arazzo/cyclecalcs-eclipse-visibility.yml) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
-- [Arazzo](arazzo/cyclecalcs-sun-moon-calendar.yml) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
+- [Sign up](https://rapidapi.com/info-8KZIhinZ9/api/cyclecalcs-astronomy-api3)
+- [Support](https://www.cyclecalcs.com/about.html)
+- [Terms of service](https://www.cyclecalcs.com/api/terms.html)
+- [Privacy policy](https://www.cyclecalcs.com/privacy.html)
+- [Status](https://stats.uptimerobot.com/b2ue50rVZI)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** CycleCalcs
-**Email:** info@cyclecalcs.com
-**URL:** https://www.cyclecalcs.com
+**Kin Score 67.1** — exemplar · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.0 |
+| Contract quality | 65.6 |
+| Contract governance | 47.0 |
+| Operational transparency | 71.1 |
+| Developer ergonomics | 63.7 |
+| Access clarity | 65.8 |
+
+**Agent readiness 49.4** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | verified |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cyclecalcs/](https://apis.io/providers/cyclecalcs/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for CycleCalcs: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/cyclecalcs/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
