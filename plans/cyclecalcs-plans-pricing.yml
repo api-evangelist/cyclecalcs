@@ -1,0 +1,146 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://rapidapi.com/info-8KZIhinZ9/api/cyclecalcs-astronomy-api3
+sources:
+- https://rapidapi.com/info-8KZIhinZ9/api/cyclecalcs-astronomy-api3
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T120612
+  grounding: every price_text was found verbatim in the fetched page text
+audience: developer-api
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: RapidAPI listing with subscription plans table; also shown as $0.00 BASIC, $5.00 PRO, $9.00 ULTRA,
+  $15.00 MEGA.
+plan_count: 4
+currency: USD
+plans:
+- name: BASIC
+  price_text: $0
+  price: 0
+  currency: USD
+  period: month
+  unit: requests
+  included_quota: 5,000 requests a day
+  overage: 'Every quota is a hard limit: a request past it is refused, never billed.'
+- name: PRO
+  price_text: $5 a month
+  price: 5
+  currency: USD
+  period: month
+  unit: requests
+  included_quota: 500,000 requests a month
+  overage: no overage billing
+- name: ULTRA
+  price_text: $9 a month
+  price: 9
+  currency: USD
+  period: month
+  unit: requests
+  included_quota: 800,000 requests a month
+  overage: no overage billing
+- name: MEGA
+  price_text: $15 a month
+  price: 15
+  currency: USD
+  period: month
+  unit: requests
+  included_quota: 1,000,000 requests a month
+  overage: no overage billing
+rate_limit_statements:
+- 5 per second
+- 10 per second
+- 20 per second
+- 33 per second
+x-canonical:
+  generated: '2026-11-01'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - free
+  - hybrid
+  - metered
+  - subscription
+  units:
+  - request
+  plans:
+  - name: BASIC
+    access: other
+    model: metered
+    model_how: derived
+    units:
+    - request
+    periods:
+    - month
+  - name: PRO
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - request
+    periods:
+    - month
+  - name: ULTRA
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - request
+    periods:
+    - month
+  - name: MEGA
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - request
+    periods:
+    - month
+  - name: Basic
+    access: free
+    model: free
+    model_how: derived
+    units:
+    - request
+    periods:
+    - day
+    - hour
+    - minute
+    - month
+  - name: Pro
+    access: other
+    model: subscription
+    model_how: stated
+    units:
+    - request
+    periods:
+    - day
+    - hour
+    - minute
+    - month
+  - name: Ultra
+    access: other
+    model: subscription
+    model_how: stated
+    units:
+    - request
+    periods:
+    - day
+    - hour
+    - minute
+    - month
+  - name: Mega
+    access: other
+    model: subscription
+    model_how: stated
+    units:
+    - request
+    periods:
+    - day
+    - hour
+    - minute
+    - month
