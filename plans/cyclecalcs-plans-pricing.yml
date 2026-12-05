@@ -58,7 +58,7 @@ rate_limit_statements:
 - 20 per second
 - 33 per second
 x-canonical:
-  generated: '2026-11-20'
+  generated: '2026-12-04'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - free
